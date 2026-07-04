@@ -1,0 +1,1259 @@
+ html {
+     scroll-behavior: smooth;
+ }
+
+ * {
+     font-family: 'DM Sans', sans-serif;
+ }
+
+ #home,
+ #features,
+ #works,
+ #pricing,
+ #testimonials,
+ #contact {
+     scroll-margin-top: 80px;
+
+ }
+
+ .navBar {
+     display: flex;
+     justify-content: space-between;
+     align-items: center;
+
+     padding: 12px 40px;
+
+     background: #fff;
+
+     position: sticky;
+     top: 0;
+     z-index: 1000;
+
+     box-shadow: 0 4px 10px rgba(0, 0, 0, .15);
+ }
+
+ #logo {
+     position: static;
+ }
+
+ #logo img {
+     width: 60px;
+     height: 60px;
+ }
+
+ .navBar ul {
+     display: flex;
+     align-items: center;
+     gap: 30px;
+
+     list-style: none;
+     padding: 0;
+     margin: 0;
+ }
+
+ .navBar ul li a {
+     text-decoration: none;
+     color: #000;
+     font-weight: 600;
+     transition: .3s;
+ }
+
+ .navBar ul li a:hover {
+     color: #2536eb;
+ }
+
+ .btn {
+     display: flex;
+     gap: 15px;
+ }
+
+ .btn button {
+     padding: 10px 18px;
+     border: none;
+     border-radius: 6px;
+     background: white;
+     cursor: pointer;
+     font-weight: bold;
+     transition: .3s;
+ }
+
+ .btn button:hover {
+     background: #2536eb;
+     color: white;
+ }
+
+ .container1 {
+     background: #f8fafc;
+     padding: 70px 60px;
+ }
+
+ .hero-content {
+     display: flex;
+     justify-content: space-between;
+     align-items: center;
+     gap: 60px;
+     width: 100%;
+ }
+
+ .hero-text {
+     flex: 1;
+ }
+
+ .dashimg {
+     flex: 1;
+     text-align: right;
+ }
+
+ .dashimg img {
+     width: 100%;
+     max-width: 650px;
+     height: auto;
+     box-shadow: 0 4px 15px rgba(0, 0, 0, .3);
+     animation: float 3s infinite ease-in-out;
+ }
+
+ .badge {
+     display: inline-block;
+     background: #dbeafe;
+     color: #2536eb;
+     padding: 8px 16px;
+     border-radius: 20px;
+     font-size: 14px;
+     font-weight: bold;
+ }
+
+ .container1 h1 {
+
+     font-size: 60px;
+
+     margin: 20px 0;
+ }
+
+ .para2 {
+
+     margin-bottom: 25px;
+
+     color: #555;
+
+     line-height: 28px;
+ }
+
+ .homeButtons {
+
+     display: flex;
+
+     gap: 15px;
+
+     margin-bottom: 25px;
+
+ }
+
+ .homeButtons button {
+
+     padding: 14px 22px;
+
+     border-radius: 6px;
+
+     cursor: pointer;
+
+     font-weight: bold;
+     border: 2px;
+ }
+
+
+
+
+ .offers ul {
+
+     display: flex;
+
+     gap: 20px;
+
+     padding: 0;
+
+     list-style: none;
+
+     color: #2536eb;
+
+     font-weight: bold;
+
+     flex-wrap: wrap;
+ }
+
+
+ .homeButtons button:hover {
+     background-color: blue;
+     color: white;
+ }
+
+
+
+
+ @keyframes float {
+     50% {
+         transform: translateY(-15px);
+     }
+ }
+
+ /* This is Features Section */
+
+ .features {
+     /* border: 2px solid red; */
+     padding: 70px 40px;
+     display: flex;
+     flex-direction: column;
+     text-align: center;
+
+
+
+ }
+
+ .features i {
+     font-size: 35px;
+     color: #2536eb;
+     background-color: #dbeafe;
+     padding: 3px;
+     border-radius: 50%;
+ }
+
+ .badge2 p {
+     /* margin-left: 600px; */
+     padding: 0px 10px;
+     display: inline-block;
+     /* border: 2px solid green; */
+     background-color: #dbeafe;
+     border-radius: 15px;
+     color: blue;
+     font-weight: bold;
+     margin-bottom: 1px;
+     margin-top: 35px;
+ }
+
+ .heading2 h1 {
+     margin: 10px 400px;
+     padding: 1px 10px;
+     margin-top: 5px;
+
+
+ }
+
+ .para3 p {
+     /* margin-left: 400px; */
+     margin-top: 3px;
+     margin-bottom: 1px;
+ }
+
+ .cards {
+     display: flex;
+     justify-content: center;
+     gap: 30px;
+     flex-wrap: wrap;
+     padding: 30px;
+ }
+
+ .sfCard,
+ .srCard,
+ .paCard {
+     flex: 1 1 280px;
+     max-width: 350px;
+     padding: 25px;
+     border-radius: 12px;
+     box-shadow: 0px 4px 15px rgba(0, 0, 0, .15);
+     transition: .3s;
+     text-align: center;
+ }
+
+ .sfCard:hover,
+ .srCard:hover,
+ .paCard:hover {
+     transform: translateY(-8px);
+ }
+
+ /* THIS IS END OF FEATURES SECTION */
+
+ /* THIS IS START OF HOW IT WORKS SECTION */
+ .works {
+     /* border: 2px solid red; */
+     padding: 70px 40px;
+     display: flex;
+     flex-direction: column;
+     text-align: center;
+ }
+
+ .badge3 p {
+     display: inline-block;
+     /* border: 2px solid red; */
+     border-radius: 10px;
+     color: blue;
+     background-color: #dbeafe;
+     font-weight: bold;
+     padding: 0px 10px;
+     margin-bottom: 0px;
+
+ }
+
+ .heading3 h1 {
+     margin-bottom: 1px;
+     margin-top: 10px;
+
+ }
+
+ .workCards {
+     display: flex;
+     justify-content: center;
+     align-items: stretch;
+     gap: 30px;
+     flex-wrap: wrap;
+     margin-top: 40px;
+ }
+
+ .accountBox,
+ .tasksBox,
+ .completeBox {
+
+     flex: 1 1 250px;
+     max-width: 320px;
+
+     padding: 25px;
+
+     border-radius: 12px;
+
+     text-align: center;
+
+     box-shadow: 0 4px 15px rgba(0, 0, 0, .15);
+
+     transition: .3s;
+ }
+
+ .accountBox:hover,
+ .tasksBox:hover,
+ .completeBox:hover {
+
+     transform: translateY(-8px);
+ }
+
+ .works i {
+
+     font-size: 35px;
+
+     color: #2536eb;
+
+     background: #dbeafe;
+
+     padding: 15px;
+
+     border-radius: 50%;
+
+     margin-bottom: 15px;
+ }
+
+ /* THIS IS END OF HOW IT WORKS SECTION */
+
+ .pricing {
+     /* border: 2px solid red; */
+     padding: 70px 40px;
+     text-align: center;
+     display: flex;
+     flex-direction: column;
+     text-align: center;
+ }
+
+ .badge4 p {
+     display: inline-block;
+     /* border: 2px solid red; */
+     border-radius: 10px;
+     color: blue;
+     background-color: #dbeafe;
+     font-weight: bold;
+     padding: 0px 10px;
+     margin-bottom: 5px;
+
+ }
+
+ .heading4 h1 {
+     margin-bottom: 1px;
+     margin-top: 6px;
+ }
+
+ .plans {
+     display: flex;
+     justify-content: center;
+     align-items: stretch;
+     gap: 25px;
+     flex-wrap: wrap;
+     margin-top: 40px;
+ }
+
+ .basic,
+ .pro,
+ .enterprise {
+
+     flex: 1 1 280px;
+     max-width: 340px;
+
+     padding: 30px;
+
+     border-radius: 12px;
+
+     text-align: left;
+
+     box-shadow: 0 4px 15px rgba(0, 0, 0, .15);
+
+     transition: .3s;
+ }
+
+ .pro {
+     background: #cfcfe0;
+     border: 2px solid blue;
+ }
+
+ .basic:hover,
+ .pro:hover,
+ .enterprise:hover {
+
+     transform: translateY(-10px);
+ }
+
+ .basic ul,
+ .pro ul,
+ .enterprise ul {
+     list-style: none;
+     padding-left: 0;
+ }
+
+ .basic h3,
+ .pro h3,
+ .enterprise h3 {
+     margin-bottom: 5px;
+ }
+
+ .basic h2,
+ .pro h2,
+ .enterprise h2 {
+     margin: 5px 0;
+ }
+
+ .basic p,
+ .pro p,
+ .enterprise p {
+     margin-top: 15px;
+     margin-bottom: 15px;
+ }
+
+ .pricing button {
+
+     width: 100%;
+
+     padding: 12px;
+
+     margin-top: 20px;
+
+     border-radius: 6px;
+
+     cursor: pointer;
+
+     font-weight: bold;
+     border: 1px;
+ }
+
+ .pricing button:hover {
+     background-color: blue;
+     color: white;
+ }
+
+ .pro h2 {
+     color: blue;
+ }
+
+ /* PLAN SECTION ENDS HERE */
+
+
+ /* TETIMONIAL SECTION STARTS FROM HERE */
+ .testimonials {
+     /* border: 2px solid red; */
+     display: flex;
+     padding: 70px 40px;
+     flex-direction: column;
+     text-align: center;
+     box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.15);
+ }
+
+
+ .badge5 p {
+     display: inline-block;
+     /* border: 2px solid red; */
+     border-radius: 10px;
+     color: blue;
+     background-color: #dbeafe;
+     font-weight: bold;
+     padding: 0px 10px;
+     margin-top: 30px;
+     margin-bottom: 1px;
+ }
+
+ .heading5 h1 {
+     margin-bottom: 1px;
+     margin-top: 10px;
+ }
+
+ .testimonialCards {
+     display: flex;
+     justify-content: center;
+     align-items: stretch;
+     flex-wrap: wrap;
+     gap: 25px;
+     margin-top: 40px;
+ }
+
+ .user1,
+ .user2,
+ .user3 {
+
+     flex: 1 1 280px;
+     max-width: 340px;
+
+     padding: 25px;
+
+     border-radius: 12px;
+
+     background: white;
+
+     box-shadow: 0 4px 15px rgba(0, 0, 0, .15);
+
+     text-align: left;
+
+     transition: .3s;
+ }
+
+ .user1:hover,
+ .user2:hover,
+ .user3:hover {
+
+     transform: translateY(-8px);
+ }
+
+ .user1 img,
+ .user2 img,
+ .user3 img {
+
+     width: 70px;
+     height: 70px;
+
+     border-radius: 50%;
+
+     object-fit: cover;
+
+     margin-bottom: 15px;
+ }
+
+ .user1 h3,
+ .user2 h3,
+ .user3 h3 {
+     margin: 5px 0;
+ }
+
+ .user1 p,
+ .user2 p,
+ .user3 p {
+     margin: 8px 0;
+ }
+
+ .testimonialCards i {
+     color: yellow;
+ }
+
+ /* END OF TESTIMONIAL SECTION */
+
+
+ /* GET IN TOUCH SECTION */
+
+ .getintouch {
+     /* border: 2px solid red; */
+     padding: 70px 40px;
+     display: flex;
+     flex-direction: column;
+
+
+
+ }
+
+ .contact-content {
+     display: flex;
+     justify-content: space-between;
+     align-items: flex-start;
+     gap: 60px;
+ }
+
+ .contact-text {
+     flex: 1;
+ }
+
+ .contact-form {
+     flex: 1;
+ }
+
+ .badge6 p {
+     display: inline-block;
+     background: #dbeafe;
+     color: #2536eb;
+     padding: 8px 15px;
+     border-radius: 20px;
+     font-weight: bold;
+ }
+
+ .heading6 h1 {
+     margin: 20px 0;
+ }
+
+ .paralast p {
+     color: #555;
+ }
+
+ .inputRow {
+     display: flex;
+     gap: 15px;
+     margin-bottom: 15px;
+ }
+
+ .nameBox,
+ .emailBox {
+     flex: 1;
+ }
+
+ .nameBox input,
+ .emailBox input {
+     width: 100%;
+     padding: 12px;
+     border: 1px solid #ccc;
+     border-radius: 6px;
+     box-sizing: border-box;
+ }
+
+ .messageBox textarea {
+     width: 100%;
+     height: 140px;
+     padding: 12px;
+     border: 1px solid #ccc;
+     border-radius: 6px;
+     resize: none;
+ }
+
+ .contact-form button {
+     margin-top: 20px;
+     padding: 14px 25px;
+     font-size: 16px;
+     width: 180px;
+     border: none;
+     border-radius: 6px;
+     background: #2536eb;
+     color: white;
+     cursor: pointer;
+     font-weight: bold;
+
+ }
+
+
+
+
+ /* END OF GET IN TOUCH SECTION  */
+
+
+ .footer {
+     background: linear-gradient(to right, #02142f, #001d4d);
+     color: white;
+
+     display: flex;
+     justify-content: space-between;
+     align-items: flex-start;
+
+     flex-wrap: wrap;
+
+     gap: 40px;
+
+     padding: 60px 80px;
+ }
+
+ .footer-column {
+     flex: 1 1 180px;
+     min-width: 180px;
+
+     display: flex;
+     flex-direction: column;
+ }
+
+ .footer-column h4 {
+     margin-bottom: 10px;
+ }
+
+ .footer-column p {
+     margin: 6px 0px;
+     font-size: 14px;
+ }
+
+ .social-icons {
+     margin-top: 20px;
+ }
+
+ .social-icons i {
+     font-size: large;
+     margin-right: 15px;
+     cursor: pointer;
+
+ }
+
+ .newsLetter {
+     display: flex;
+     gap: 10px;
+     margin-top: 15px;
+ }
+
+ .newsLetter input {
+     flex: 1;
+     padding: 12px;
+     border: none;
+     border-radius: 6px;
+     outline: none;
+     background: #02142f;
+     color: white;
+ }
+
+ .newsLetter button {
+     padding: 12px 18px;
+     border: none;
+     border-radius: 6px;
+     cursor: pointer;
+ }
+
+
+
+ .copyright {
+     background-color: #001633;
+     color: white;
+     text-align: center;
+     padding: 15px;
+     font-size: 14px;
+ }
+
+ .footer-column a {
+     text-decoration: none;
+     color: white;
+ }
+
+ .footer-column a:hover {
+     color: #4f7cff;
+ }
+
+
+ /* ADDED MEDIA QURIES TO MAKE THIS SITE RESPONSIVE */
+
+ /* FOR TABLETS */
+ @media (max-width:992px) {
+
+     .navBar {
+
+         padding: 15px 20px;
+     }
+
+     .navBar ul {
+         gap: 15px;
+
+     }
+
+     .btn {
+
+         gap: 10px;
+     }
+
+     .btn button {
+         border: none;
+     }
+
+     #logo {
+         position: static;
+     }
+
+     .container1 {
+         height: auto;
+         padding: 40px 30px;
+         text-align: center;
+     }
+
+
+     .badge,
+     .container1 h1,
+     .para2,
+     .homeButtons {
+         position: static;
+     }
+
+     .offers {
+         position: static;
+         margin-top: 20px;
+     }
+
+     .offers ul {
+         justify-content: center;
+         flex-wrap: wrap;
+     }
+
+     .dashimg {
+         position: static;
+         margin-top: 40px;
+     }
+
+     .hero-content {
+
+         gap: 40px;
+     }
+
+     .container1 h1 {
+
+         font-size: 48px;
+     }
+
+     .heading2 h1 {
+         margin: 10px 0;
+     }
+
+     .cards {
+         gap: 20px;
+     }
+
+     .workCards {
+
+         gap: 20px;
+     }
+
+     .plans {
+
+         gap: 20px;
+     }
+
+     .testimonialCards {
+
+         gap: 20px;
+     }
+
+     .getintouch {
+         padding: 60px 30px;
+     }
+
+     .contact-content {
+         gap: 40px;
+     }
+
+     .heading6 h1 {
+         font-size: 38px;
+     }
+
+     .footer {
+
+         padding: 50px 40px;
+
+         gap: 30px;
+     }
+
+
+ }
+
+ /* FOR MOBILE PHONES */
+ @media (max-width:768px) {
+
+     .navBar {
+         flex-wrap: wrap;
+         justify-content: center;
+         padding: 0px 15px;
+     }
+
+     #logo {
+         margin-bottom: 10px;
+     }
+
+     .navBar ul {
+         display: flex;
+         flex-wrap: wrap;
+         justify-content: center;
+         gap: 10px;
+         font-size: 14px;
+         margin: 10px 0;
+     }
+
+     .btn {
+         width: 100%;
+         justify-content: center;
+         margin-top: 4px;
+
+     }
+
+     .btn button {
+         padding: 5px 5px;
+         font-size: 14px;
+         border: 2px;
+         border: 1px solid black;
+     }
+
+     .container1 {
+         padding: 10px 20px;
+     }
+
+     .container1 h1 {
+         font-size: 40px;
+     }
+
+     .hero-content {
+         flex-direction: column;
+         text-align: center;
+     }
+
+     .homeButtons {
+         display: flex;
+         flex-direction: column;
+         align-items: center;
+     }
+
+     .homeButtons button {
+         width: 220px;
+         margin: 8px 0;
+     }
+
+     .offers ul {
+         flex-direction: column;
+         align-items: center;
+         gap: 10px;
+     }
+
+     .dashimg img {
+         max-width: 100%;
+     }
+
+     .hero-content {
+
+         flex-direction: column;
+
+         text-align: center;
+     }
+
+     .hero-text {
+
+         width: 100%;
+     }
+
+     .homeButtons {
+
+         justify-content: center;
+
+         flex-wrap: wrap;
+     }
+
+     .offers ul {
+
+         justify-content: center;
+     }
+
+     .dashimg {
+
+         text-align: center;
+     }
+
+     .container1 h1 {
+
+         font-size: 40px;
+     }
+
+     .cards {
+         flex-direction: column;
+         align-items: center;
+     }
+
+     .sfCard,
+     .srCard,
+     .paCard {
+         width: 70%;
+         max-width: 400px;
+     }
+
+     .workCards {
+
+         flex-direction: column;
+
+         align-items: center;
+     }
+
+     .accountBox,
+     .tasksBox,
+     .completeBox {
+
+         width: 70%;
+         max-width: 400px;
+     }
+
+     .plans {
+
+         flex-direction: column;
+
+         align-items: center;
+     }
+
+     .basic,
+     .pro,
+     .enterprise {
+
+         width: 60%;
+         max-width: 400px;
+     }
+
+     .testimonialCards {
+
+         flex-direction: column;
+
+         align-items: center;
+     }
+
+     .user1,
+     .user2,
+     .user3 {
+
+         width: 90%;
+         max-width: 400px;
+     }
+
+     .getintouch {
+         padding: 50px 20px;
+     }
+
+     .contact-content {
+         flex-direction: column;
+         align-items: center;
+         text-align: center;
+     }
+
+     .contact-text,
+     .contact-form {
+         width: 100%;
+     }
+
+     .inputRow {
+         flex-direction: column;
+         gap: 15px;
+     }
+
+     .nameBox,
+     .emailBox {
+         width: 100%;
+     }
+
+     .messageBox {
+         width: 100%;
+     }
+
+     .messageBox textarea {
+         width: 100%;
+         box-sizing: border-box;
+     }
+
+     .contact-form button {
+         width: 100%;
+     }
+
+     .footer {
+
+         flex-direction: column;
+
+         text-align: center;
+
+         align-items: center;
+
+         padding: 50px 20px;
+     }
+
+     .footer-column {
+
+         width: 100%;
+     }
+
+     .social-icons {
+
+         margin: 10px 0 25px;
+     }
+
+     .newsLetter {
+
+         justify-content: center;
+     }
+
+ }
+
+
+
+
+ /* FOR SMALL PHONES */
+ @media (max-width:480px) {
+
+
+     .navBar {
+         padding: 15px;
+     }
+
+     .navBar ul {
+         flex-wrap: wrap;
+         justify-content: center;
+         gap: 12px;
+         font-size: 14px;
+     }
+
+     .btn {
+         gap: 10px;
+     }
+
+     .btn button {
+         padding: 8px 12px;
+         font-size: 14px;
+     }
+
+
+     #logo img {
+
+         width: 50px;
+         height: 50px;
+     }
+
+     .container1 {
+         padding: 30px 15px;
+     }
+
+     .container1 h1 {
+         font-size: 30px;
+         line-height: 40px;
+     }
+
+     .para2 p {
+         font-size: 15px;
+     }
+
+     .badge {
+         font-size: 12px;
+     }
+
+     .homeButtons button {
+         width: 100%;
+         max-width: 250px;
+     }
+
+     .container1 {
+
+         padding: 40px 20px;
+     }
+
+     .container1 h1 {
+
+         font-size: 32px;
+     }
+
+     .homeButtons {
+
+         flex-direction: column;
+     }
+
+     .homeButtons button {
+
+         width: 100%;
+     }
+
+     .offers ul {
+
+         flex-direction: column;
+
+         gap: 10px;
+     }
+
+     .features {
+         padding: 50px 20px;
+     }
+
+     .heading2 h1 {
+         font-size: 30px;
+     }
+
+     .works {
+
+         padding: 50px 20px;
+     }
+
+     .heading3 h1 {
+
+         font-size: 30px;
+     }
+
+     .pricing {
+
+         padding: 50px 20px;
+     }
+
+     .heading4 h1 {
+
+         font-size: 30px;
+     }
+
+     .testimonials {
+
+         padding: 50px 20px;
+     }
+
+     .heading5 h1 {
+
+         font-size: 30px;
+     }
+
+     .getintouch {
+         padding: 40px 15px;
+     }
+
+     .heading6 h1 {
+         font-size: 30px;
+     }
+
+     .paralast p {
+         font-size: 15px;
+         line-height: 24px;
+     }
+
+     .badge6 p {
+         font-size: 12px;
+         padding: 6px 12px;
+     }
+
+     .nameBox input,
+     .emailBox input,
+     .messageBox textarea {
+         font-size: 14px;
+     }
+
+
+     .footer {
+
+         padding: 40px 15px;
+     }
+
+     .newsLetter {
+
+         flex-direction: column;
+     }
+
+     .newsLetter input,
+     .newsLetter button {
+
+         width: 100%;
+
+         box-sizing: border-box;
+     }
+
+     .copyright {
+
+         font-size: 13px;
+
+         padding: 12px;
+     }
+
+
+
+ }
